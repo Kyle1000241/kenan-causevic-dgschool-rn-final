@@ -20,10 +20,20 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.silenthill2.kenancausevicdgschoolrnfinal"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b35b54de-d8a3-4b7c-a8f2-00744b1f7856"
+      }
+    },
+    "owner": "silenthill2",
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
